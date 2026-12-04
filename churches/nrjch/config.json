@@ -48,7 +48,8 @@
     "fellowship": true,
     "offering": true,
     "bibleReading": true,
-    "schedule": true
+    "schedule": true,
+    "extras": true
   },
   "dutyRoles": ["기도", "안내", "봉헌"],
   "fellowshipTags": ["별세", "축하", "성경쓰기"],
