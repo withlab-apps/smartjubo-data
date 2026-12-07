@@ -52,7 +52,7 @@
     "extras": true
   },
   "dutyRoles": ["기도", "안내", "봉헌"],
-  "fellowshipTags": ["별세", "축하", "성경쓰기"],
+  "fellowshipTags": ["별세", "이사", "축하", "성경쓰기"],
   "churchLifeTags": ["오늘", "예고", "안내", "정기", "특별", "선교부", "동산", "청년1부", "청년2부", "기타"],
   "bibleVersion": "GAE",
 
