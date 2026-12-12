@@ -31,7 +31,7 @@
   },
 
   "services": [
-    { "key": "p12", "label": "1·2부",     "time": "7:30 / 9:00" },
+    { "key": "p12", "label": "1·2부 예배",     "time": "7:30 / 9:00" },
     { "key": "p3",  "label": "3부 예배",  "time": "오전 11:00", "main": true },
     { "key": "p4",  "label": "4부 청년부", "time": "오후 1:00" },
     { "key": "pm",  "label": "오후 예배", "time": "오후 4:00", "muted": true }
