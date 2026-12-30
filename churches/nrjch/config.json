@@ -16,7 +16,7 @@
   "phone": "02-814-3425",
   "email": "nrjch@nrjch.or.kr",
   "mapUrl": "https://www.nrjch.or.kr/company/location_1",
-  "quickLinks": [ { "label": "장소·차량·도서대출 예약", "url": "https://nrjchwith.imweb.me/" } ],
+  "quickLinks": [ { "label": "장소·차량·도서대출 예약", "url": "https://nrjchwith.imweb.me/" }, { "label": "부서회계관리시스템", "url": "https://app.withlab.org/" } ],
 
   "banner": "banner.jpg",
   "logo": "",
