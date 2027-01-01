@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01 20:14",
+ "updated": "2027-01-01 21:14",
  "host": "jubo.withlab.org",
  "days": {
   "2026-12-29": {
@@ -16,8 +16,8 @@
    "visits": 48
   },
   "2027-01-01": {
-   "views": 21,
-   "visits": 21
+   "views": 42,
+   "visits": 42
   }
  }
 }
